@@ -4,4 +4,4 @@ How much can reweighting save when fitting least squares on a subset of the data
 
 Keywords: least squares, data selection, leverage scores, volume sampling
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/regression-data-selection-with-limited-weight-range.html) | [DOI](https://doi.org/10.5281/zenodo.25620314)
